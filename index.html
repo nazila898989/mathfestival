@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>ریاضیدانان بزرگ | خوارزمی و فیثاغورس</title>
+
+<style>
+body{
+    font-family: Tahoma, sans-serif;
+    margin:0;
+    background: linear-gradient(to bottom,#f9f9f9,#e0e0ff);
+    color:#111;
+    line-height:1.8;
+}
+
+/* منو */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#6a5acd;
+    padding:12px;
+    text-align:center;
+    z-index:1000;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+nav a{
+    color:#fff;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:16px;
+    transition: 0.3s;
+}
+nav a:hover{
+    color:#ffd700;
+    transform: scale(1.1);
+}
+
+/* بخش‌ها */
+section{
+    padding:100px 40px;
+    margin-top:30px;
+}
+.box{
+    background:rgba(255,255,255,0.85);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.box:hover{
+    transform: translateY(-5px);
+}
+
+/* تیترها */
+h1,h2{
+    text-align:center;
+    border:3px solid #6a5acd;
+    padding:12px;
+    border-radius:20px;
+    box-shadow:0 0 15px #6a5acd;
+    background:linear-gradient(to right,#fff0ff,#e0e0ff);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* کوییز */
+.quiz label{
+    display:block;
+    background:#dcdcff;
+    padding:12px;
+    margin:10px 0;
+    border-radius:12px;
+    cursor:pointer;
+    transition: 0.3s;
+}
+.quiz label:hover{
+    background:#c0c0ff;
+}
+.quiz input{
+    margin-left:10px;
+}
+.correct{
+    background:#1e7f3f !important;
+    color:#fff;
+}
+.wrong{
+    background:#8b1e1e !important;
+    color:#fff;
+}
+
+/* دکمه بالا */
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    background:#6a5acd;
+    color:#fff;
+    padding:12px 18px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-weight:bold;
+    box-shadow:0 5px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+#topBtn:hover{
+    background:#483d8b;
+}
+</style>
+</head>
+
+<body>
+<nav>
+<a href="#intro">عنوان</a>
+<a href="#kh">خوارزمی</a>
+<a href="#py">فیثاغورس</a>
+<a href="#quiz">کوییز</a>
+<a href="#info">مشخصات</a>
+</nav>
+
+<section id="intro">
+<div class="box">
+<h1>ریاضیدانان بزرگ جهان</h1>
+<p>
+در این سایت با دو ریاضیدان بزرگ تاریخ آشنا می‌شویم: محمد بن موسی خوارزمی و فیثاغورس.
+هدف این پروژه جشنواره مدرسه‌ای، آشنایی با زندگی، آثار، دستاوردها و تأثیر این دانشمندان بر پیشرفت علم ریاضی و فناوری است.
+در این سایت شما می‌توانید زندگی‌نامه، دستاوردهای علمی و یک کوییز جذاب را تجربه کنید.
+</p>
+</div>
+</section>
+
+<section id="kh">
+<div class="box">
+<h2>محمد بن موسی خوارزمی</h2>
+<p>
+محمد بن موسی خوارزمی، ریاضیدان، منجم و جغرافیدان بزرگ ایرانی، در قرن سوم هجری زندگی می‌کرد.
+او یکی از پایه‌گذاران علم جبر به شمار می‌رود و آثار او نقش اساسی در توسعه ریاضیات در جهان داشته است.
+کتاب معروفش "کتاب الجبر و المقابله" پایه‌ای برای حل معادلات خطی و درجه دوم شد و هنوز هم در مدارس و دانشگاه‌ها مورد استفاده قرار می‌گیرد.
+خوارزمی در نجوم و جغرافیا نیز فعالیت داشت و نقشه‌ها و تقویم‌هایی ارائه کرده که در زمان خود بسیار پیشرفته بود.
+نام الگوریتم از نام او گرفته شده و بسیاری از مفاهیم رایانه‌ای امروزی، ریشه در کارهای او دارد.
+زندگی او الهام‌بخش ریاضیدانان بعدی در ایران و اروپا بوده و آثارش به چندین زبان ترجمه شده است.
+خوارزمی علاوه بر این‌ها، در ارائه روش‌های خلاقانه برای حل مسائل ریاضی و تبدیل آن‌ها به قوانین سیستماتیک مهارت داشت.
+</p>
+</div>
+</section>
+<section id="py">
+<div class="box">
+<h2>فیثاغورس</h2>
+<p>
+فیثاغورس، فیلسوف و ریاضیدان یونانی، حدود ۲۵۰۰ سال پیش زندگی می‌کرد و مکتب فیثاغورسی‌ها را تأسیس نمود.
+او به خاطر قضیه معروف فیثاغورس که ارتباط بین اضلاع مثلث قائم‌الزاویه را توضیح می‌دهد، شناخته شده است.
+فیثاغورس باور داشت که اعداد اساس تمام چیزها هستند و جهان بر پایه نظم و نسبت‌های ریاضی ساخته شده است.
+مکتب او در فلسفه، موسیقی، و علم ریاضی تاثیر زیادی داشته و همچنان آموزش آن در مدارس و دانشگاه‌ها ادامه دارد.
+فیثاغورس به همراه شاگردانش به کشف نسبت‌ها، هندسه و کاربرد آن در زندگی روزمره علاقه داشتند.
+اندیشه‌های او الهام‌بخش ریاضیدانان و فلاسفه بعدی در اروپا و جهان بوده است.
+</p>
+</div>
+</section>
+
+<section id="quiz">
+<div class="box quiz">
+<h2>کوییز پایانی</h2>
+
+<p>1) بنیان‌گذار علم جبر کیست؟</p>
+<label><input type="radio" name="q1" onclick="check(this,true)"> خوارزمی</label>
+<label><input type="radio" name="q1" onclick="check(this,false)"> فیثاغورس</label>
+
+<p>2) قضیه مثلث قائم مربوط به کدام دانشمند است؟</p>
+<label><input type="radio" name="q2" onclick="check(this,false)"> خوارزمی</label>
+<label><input type="radio" name="q2" onclick="check(this,true)"> فیثاغورس</label>
+
+<p>3) واژه الگوریتم از نام چه کسی گرفته شده است؟</p>
+<label><input type="radio" name="q3" onclick="check(this,true)"> خوارزمی</label>
+<label><input type="radio" name="q3" onclick="check(this,false)"> فیثاغورس</label>
+
+<p>4) کدام دانشمند در نقشه‌کشی و جغرافیا نیز فعالیت داشته است؟</p>
+<label><input type="radio" name="q4" onclick="check(this,true)"> خوارزمی</label>
+<label><input type="radio" name="q4" onclick="check(this,false)"> فیثاغورس</label>
+
+<p>5) کدام یک به کشف نسبت‌ها و کاربرد آن در موسیقی علاقه داشته است؟</p>
+<label><input type="radio" name="q5" onclick="check(this,false)"> خوارزمی</label>
+<label><input type="radio" name="q5" onclick="check(this,true)"> فیثاغورس</label>
+
+<p>6) کدام دانشمند آثارش به چندین زبان ترجمه شده و الهام‌بخش ریاضیدانان بعدی بوده است؟</p>
+<label><input type="radio" name="q6" onclick="check(this,true)"> خوارزمی</label>
+<label><input type="radio" name="q6" onclick="check(this,false)"> فیثاغورس</label>
+
+</div>
+</section>
+
+<script>
+function check(el, isCorrect) {
+    // پیدا کردن label مربوط به همان سوال
+    var parentDiv = el.closest(".quiz");
+    var questionName = el.name;
+    var labels = parentDiv.querySelectorAll('input[name="' + questionName + '"]');
+    
+    // قفل کردن و نشون دادن جواب درست/نادرست
+    labels.forEach(inp => {
+        inp.disabled = true; // دیگه نمیتونن تغییر بدن
+        inp.parentElement.classList.remove("correct","wrong");
+        if(inp === el){
+            if(isCorrect){
+                inp.parentElement.classList.add("correct");
+            }else{
+                inp.parentElement.classList.add("wrong");
+            }
+        }
+    });
+}
+</script>
+<section id="info">
+<div class="box">
+<h2>مشخصات پروژه</h2>
+<p>
+نام دانش‌آموزان: نازیلا رعیتی توران پشتی و عسل سنایی<br>
+پایه: نهم<br>
+مدرسه: شهدای شهرداری<br>
+نام استان: البرز – کرج<br>
+سال تحصیلی: ۱۴۰۴–۱۴۰۵<br>
+نام دبیر: خانم ذوالفقاری
+</p>
+</div>
+</section>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+</body>
+</html>
